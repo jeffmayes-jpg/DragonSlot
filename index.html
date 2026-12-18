@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Dragon Slot — a five-reel dragon-themed virtual slot machine for Windows, with customizable payouts and a four-egg hatchling bonus game.">
+  <meta name="theme-color" content="#11101c">
+  <title>Dragon Slot — MayesTek</title>
+  <style>
+    :root { color-scheme: dark; --gold:#e8bd68; --muted:#c3bfd0; --panel:#211e31; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family: Georgia, "Times New Roman", serif; color:#f7f2e8; background:radial-gradient(ellipse at 50% -15%, #45334e 0, #171522 48%, #0c0b12 100%); min-height:100vh; }
+    a { color:var(--gold); }
+    .wrap { width:min(960px, calc(100% - 36px)); margin:0 auto; }
+    header { padding:64px 0 42px; text-align:center; }
+    .crest { font-size:3rem; line-height:1; margin-bottom:16px; }
+    .eyebrow { color:var(--gold); letter-spacing:.22em; text-transform:uppercase; font: bold .78rem Arial,sans-serif; }
+    h1 { font-size:clamp(2.8rem, 8vw, 5.2rem); line-height:1; margin:14px 0; color:#f4d99d; text-shadow:0 4px 24px #000; }
+    .tagline { max-width:680px; margin:0 auto; color:var(--muted); font-size:1.22rem; line-height:1.6; }
+    .actions { display:flex; justify-content:center; gap:14px; flex-wrap:wrap; margin:30px 0 10px; }
+    .button { display:inline-block; padding:14px 22px; border-radius:7px; text-decoration:none; font:bold 1rem Arial,sans-serif; transition:transform .15s, filter .15s; }
+    .button:hover { transform:translateY(-2px); filter:brightness(1.12); }
+    .primary { background:linear-gradient(#f3d58f,#c18a3e); color:#211729; box-shadow:0 5px 22px #0008; }
+    .secondary { border:1px solid #81718b; color:#f4e7cf; background:#ffffff0a; }
+    .version { color:#aaa4b6; font: .88rem Arial,sans-serif; margin-top:14px; }
+    main { padding:12px 0 58px; }
+    h2 { color:#f0d49a; font-size:1.8rem; text-align:center; margin:22px 0; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:16px; }
+    .feature { background:linear-gradient(145deg,#29243a,#191725); border:1px solid #5c4b62; border-radius:12px; padding:22px; box-shadow:0 10px 28px #0003; }
+    .feature .icon { font-size:1.7rem; }
+    h3 { color:#f0d49a; margin:10px 0 8px; font-size:1.2rem; }
+    .feature p, .info p, li { color:var(--muted); line-height:1.55; }
+    .info { margin-top:34px; padding:24px; border-top:1px solid #514357; border-bottom:1px solid #514357; }
+    .info h2 { margin-top:0; }
+    .info ul { max-width:680px; margin:0 auto; }
+    footer { text-align:center; color:#91899d; padding:24px 0 36px; font: .85rem Arial,sans-serif; }
+    footer a { text-decoration:none; }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <div class="crest" aria-hidden="true">🐉</div>
+    <div class="eyebrow">MayesTek presents</div>
+    <h1>DRAGON SLOT</h1>
+    <p class="tagline">Five reels. Nine paylines. A realm of dragons, mythical creatures, and a little luck.</p>
+    <div class="actions">
+      <a class="button primary" href="https://github.com/jeffmayes-jpg/DragonSlot/releases/download/v1.0.0/DragonSlot.Release.zip">Download for Windows</a>
+      <a class="button secondary" href="https://github.com/jeffmayes-jpg/DragonSlot/releases/tag/v1.0.0">Release details</a>
+    </div>
+    <div class="version">Version 1.0.0 · Windows 10/11 · 64-bit</div>
+  </header>
+
+  <main class="wrap">
+    <h2>Enter the Dragon's Realm</h2>
+    <section class="grid" aria-label="Game features">
+      <article class="feature"><div class="icon" aria-hidden="true">🎰</div><h3>Five-Reel Gameplay</h3><p>Spin five reels with three visible symbols and nine paylines. Choose your bet per line and watch each reel come to a stop.</p></article>
+      <article class="feature"><div class="icon" aria-hidden="true">🐲</div><h3>Mythical Creatures</h3><p>Encounter the Totality Dragon, Uber Dragons, Archdragon, Goroth, the Trihelical Creature, and more.</p></article>
+      <article class="feature"><div class="icon" aria-hidden="true">🥚</div><h3>Hatchling Bonus</h3><p>Find the Dragon Egg and discover the four-egg bonus game. Choose an egg and reveal your hatchling reward.</p></article>
+      <article class="feature"><div class="icon" aria-hidden="true">⚙️</div><h3>Customizable Payouts</h3><p>A password-protected administrator screen lets you configure creature payouts and hatchling rewards.</p></article>
+      <article class="feature"><div class="icon" aria-hidden="true">✨</div><h3>Play Your Way</h3><p>Use Auto Spin, choose normal or fast play, manage your credits, and save or restore your game.</p></article>
+      <article class="feature"><div class="icon" aria-hidden="true">🔊</div><h3>Sound & Atmosphere</h3><p>Enjoy fantasy artwork, ambient music, and sound effects, with controls for sound and volume.</p></article>
+    </section>
+
+    <section class="info">
+      <h2>Getting Started</h2>
+      <ul>
+        <li>Download the Windows release ZIP using the button above.</li>
+        <li>Extract the ZIP to a folder of your choice.</li>
+        <li>Run <strong>DragonSlot.exe</strong>. Keep the extracted supporting files and Assets folder together with the program.</li>
+        <li>The release is self-contained; a separate .NET installation is not required.</li>
+      </ul>
+      <p style="text-align:center;margin:22px auto 0;max-width:700px;">Dragon Slot uses virtual credits only. It does not involve real-money wagering or cash prizes.</p>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p>© 2026 MayesTek · <a href="https://github.com/jeffmayes-jpg/DragonSlot">Project repository</a></p>
+  </footer>
+</body>
+</html>
